@@ -1,0 +1,144 @@
+
+._maincontainer{
+    background-image: url(ologo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: black;
+    flex-direction: column;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+._subcontainer{
+    background: transparent;
+    background-color: rgba(240, 248, 255, 0.505);
+    padding: 40px;
+    border: 2px solid rgba(255, 255, 255, 0);
+    border-radius: 35px;
+}
+._login{
+    text-align: center;
+}
+input{
+    width: 350px;
+}
+._registercontainer{
+    flex-direction: column;
+    display: flex;
+    background-image: url(oregister.jpg);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: center;
+    height: 150vh;
+    color: white;
+}
+._register_border{
+    border: 2px solid black;
+    padding: 20px;
+   
+    background: transparent;
+}
+._register_blur{
+    background: transparent;
+   
+    background-color: rgba(12, 12, 12, 0.334);
+    
+}
+._heading{
+    text-align: center;
+}
+._aa{
+   text-decoration: none;
+   color: white;
+}
+._frontpage{
+    gap: 70px;
+    width: 800px;
+    height: 400px;
+    background-color: rgba(255, 255, 255, 0.277);
+    border-radius: 40px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.design:hover{
+     background-color: black;
+     color: aqua;
+     box-shadow: 0 0 15px orange, 0 0 15px orange;
+
+}
+._main_front_container{
+    width: 100vw;
+    height: 100vh;
+    background-image: url("https://assets-site.staticpipefy.com/production/wp-content/uploads/2022/09/employee-management-scaled.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+.design{
+    height: 50px;
+    width: 100px;
+}
+._ll{
+    color: white;
+}
+._logout{
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-image: url("https://www.digitalhrms.com/blogs/assets/uploads/The_Top_5_Reasons_Why_Employee_Management_Systems_Are_Essential_for_Any_Organization.png");
+    display: flex;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+._lovoutcover{
+    background-color: rgba(255, 255, 255, 0.377);
+    width: 600px;
+    padding: auto;
+    margin: auto;
+    text-align: center;
+    border-radius: 50px;
+    height: 200px;
+}
+
+._logout {
+  background-size: cover;
+  background-position: center;
+  
+  height: 100vh;
+  width: 100%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+._logoutcover {
+  background: rgba(255, 255, 255, 0.4);
+  padding: 40px;
+  border-radius: 30px;
+  text-align: center; 
+}
+
+._logoutbutton {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center; 
+}
+
+._button {
+  padding: 20px 25px;
+}
